@@ -47,6 +47,17 @@ All Ajenti resources had installed by apt.
 
 `sudo apt-get upgrade`
 
+## Known Issue
+
+### Can't choose PHP-FPM at content TAB by new website.
+
+Sorry, it's sometimes occur on initial boot.
+
+It's effected of default site importing at boot process. Please restart ajenti at once after create your instance.
+
+`sudo service ajenti restart`
+
+
 ## FAQ
 
 ## How to enable default site and phpMyAdmin ? 
