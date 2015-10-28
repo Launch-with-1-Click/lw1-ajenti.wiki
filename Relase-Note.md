@@ -1,3 +1,7 @@
+## Oct. 28. 2015
+
+- ajenti 1.2.30.0 (TLS patched)
+
 ## Oct. 4. 2015
 
 - Ubuntu 14.04
